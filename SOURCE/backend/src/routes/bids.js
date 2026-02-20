@@ -1,0 +1,12 @@
+const express = require('express')
+const { auth, allowRoles } = require('../middlewares/auth')
+const c = require('../controllers/bidsController')
+const r = express.Router()
+r.post('/', auth, c.place)
+r.get('/product/:productId', c.currentBid)
+r.get('/product/:productId/bids', c.getProductBids)
+r.get('/seller/auctions', auth, allowRoles('seller'), c.sellerAuctions)
+r.get('/seller/recent-auctions', auth, allowRoles('seller'), c.recentAuctions)
+r.post('/product/:productId/end', auth, allowRoles('seller'), c.endAuction)
+r.get('/seller/stats', auth, allowRoles('seller'), c.sellerStats)
+module.exports = r

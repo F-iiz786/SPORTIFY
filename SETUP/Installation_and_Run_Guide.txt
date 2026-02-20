@@ -1,0 +1,37 @@
+SPORTIFY - Installation & Run Guide
+
+Project Layout
+1) SOURCE/
+   - backend/  (Node.js API)
+   - frontend/ (React + Vite)
+2) PREREQUISITES/Local_Environment/
+   - backend.env, frontend.env (local env copies)
+   - backend_node_modules, frontend_node_modules (optional cached deps)
+
+Backend Setup (Node.js API)
+1) Open a terminal in SOURCE\backend
+2) Install dependencies:
+   - npm install
+3) Create environment file:
+   - Copy SETUP\ConfigTemplates\backend.env.example to SOURCE\backend\.env
+   - Fill required values (MongoDB URI, JWT secret, etc.)
+4) Seed sample database data (optional, for demo/testing):
+   - Set MONGODB_URI in your environment (or in PREREQUISITES\Local_Environment\backend.env)
+   - From the project root run:
+     node DATABASE/mongodb/seed_sample_data.js --reset
+5) Start backend:
+   - npm start
+
+Frontend Setup (React + Vite)
+1) Open a terminal in SOURCE\frontend
+2) Install dependencies:
+   - npm install
+3) Create environment file:
+   - Copy SETUP\ConfigTemplates\frontend.env.example to SOURCE\frontend\.env
+   - Set VITE_API_BASE_URL to your backend URL (e.g., http://localhost:3000)
+4) Start frontend:
+   - npm run dev
+
+Notes
+- PREREQUISITES\Local_Environment contains local-only folders/files that are not required for submission.
+- SETUP\Deployment contains deployment blueprints (e.g., Render) updated for the new SOURCE/ layout.

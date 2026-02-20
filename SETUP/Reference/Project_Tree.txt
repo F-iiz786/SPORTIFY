@@ -1,0 +1,348 @@
+SPORTIFY PROJECT STRUCTURE
+==========================
+
+SPORTIFY/
+│
+├── 📁 backend/                          [Node.js/Express Backend]
+│   │
+│   ├── 📁 src/                          [Source Code]
+│   │   ├── app.js                       [Express App Config]
+│   │   ├── server.js                    [Server Entry Point]
+│   │   │
+│   │   ├── 📁 config/                   [Configuration]
+│   │   │   ├── db.js                    [MongoDB Connection]
+│   │   │   └── env.js                   [Environment Variables]
+│   │   │
+│   │   ├── 📁 controllers/             [Business Logic - 20 files]
+│   │   │   ├── adminController.js
+│   │   │   ├── aiVerificationController.js
+│   │   │   ├── authController.js
+│   │   │   ├── bidsController.js
+│   │   │   ├── cartController.js
+│   │   │   ├── categoriesController.js
+│   │   │   ├── charitiesController.js
+│   │   │   ├── chatController.js
+│   │   │   ├── communityController.js
+│   │   │   ├── customerController.js
+│   │   │   ├── donationRequestController.js
+│   │   │   ├── eventsController.js
+│   │   │   ├── exchangeController.js
+│   │   │   ├── geocodingController.js
+│   │   │   ├── notificationsController.js
+│   │   │   ├── ordersController.js
+│   │   │   ├── productsController.js
+│   │   │   ├── reviewsController.js
+│   │   │   ├── sellerController.js
+│   │   │   ├── userController.js
+│   │   │   └── verificationController.js
+│   │   │
+│   │   ├── 📁 middlewares/             [Express Middlewares]
+│   │   │   ├── auth.js                 [Authentication]
+│   │   │   └── error.js                [Error Handling]
+│   │   │
+│   │   ├── 📁 models/                  [Mongoose Models - 20 files]
+│   │   │   ├── AITrainingData.js
+│   │   │   ├── Bid.js
+│   │   │   ├── Cart.js
+│   │   │   ├── Category.js
+│   │   │   ├── Charity.js
+│   │   │   ├── CommunityPost.js
+│   │   │   ├── CommunityReply.js
+│   │   │   ├── Conversation.js
+│   │   │   ├── DonationRequest.js
+│   │   │   ├── Event.js
+│   │   │   ├── ExchangeOffer.js
+│   │   │   ├── ExchangeProduct.js
+│   │   │   ├── Message.js
+│   │   │   ├── Notification.js
+│   │   │   ├── Order.js
+│   │   │   ├── Product.js
+│   │   │   ├── Report.js
+│   │   │   ├── Review.js
+│   │   │   ├── StoreImage.js
+│   │   │   ├── User.js
+│   │   │   └── Wishlist.js
+│   │   │
+│   │   ├── 📁 routes/                  [API Routes - 18 files]
+│   │   │   ├── admin.js
+│   │   │   ├── aiVerification.js
+│   │   │   ├── auth.js
+│   │   │   ├── bids.js
+│   │   │   ├── cart.js
+│   │   │   ├── categories.js
+│   │   │   ├── charities.js
+│   │   │   ├── chat.js
+│   │   │   ├── community.js
+│   │   │   ├── customer.js
+│   │   │   ├── donationRequests.js
+│   │   │   ├── events.js
+│   │   │   ├── exchange.js
+│   │   │   ├── geocoding.js
+│   │   │   ├── index.js                [Main Router]
+│   │   │   ├── notifications.js
+│   │   │   ├── orders.js
+│   │   │   ├── products.js
+│   │   │   ├── reviews.js
+│   │   │   ├── seller.js
+│   │   │   ├── sellerVerification.js
+│   │   │   └── users.js
+│   │   │
+│   │   ├── 📁 docs/                    [API Documentation]
+│   │   │   └── swagger.js             [Swagger Config]
+│   │   │
+│   │   ├── 📁 scripts/                 [Utility Scripts]
+│   │   │   └── fixAuctionProducts.js
+│   │   │
+│   │   └── 📁 seed/                    [Database Seeding]
+│   │       └── seed.js
+│   │
+│   ├── 📁 scripts/                     [Python AI Scripts]
+│   │   ├── sports_verify.py           [Sports Image Verification]
+│   │   ├── sports_train.py            [Sports Model Training]
+│   │   ├── yolo_verify.py            [YOLO Verification]
+│   │   ├── yolo_train.py             [YOLO Training]
+│   │   └── yolo_train_sports.py      [Sports Training]
+│   │
+│   ├── 📁 models/                     [AI Model Files]
+│   │   └── sports_detector.pt         [Trained Model]
+│   │
+│   ├── 📁 temp/                       [Temporary Files]
+│   ├── 📁 training_data/             [AI Training Data]
+│   ├── 📁 uploads/                    [Uploaded Files]
+│   │   ├── charities/
+│   │   ├── exchange/
+│   │   ├── products/
+│   │   ├── reviews/
+│   │   ├── store-images/
+│   │   ├── training/
+│   │   └── verification/
+│   │
+│   ├── package.json                   [Node.js Dependencies]
+│   ├── requirements.txt               [Python Dependencies]
+│   ├── requirements-python.txt        [Python Dependencies Alt]
+│   ├── build.sh                       [Build Script]
+│   ├── runtime.txt                    [Python Version]
+│   ├── .python-version                [Python Version]
+│   ├── eslint.config.js                [ESLint Config]
+│   ├── yolo11n.pt                     [YOLO11 Model]
+│   ├── YOLO11_SETUP.md                [AI Setup Guide]
+│   └── README.md                      [Backend Docs]
+│
+├── 📁 frontend-sportify-frontend-sportify/  [React Frontend]
+│   │
+│   ├── 📁 src/                        [Source Code]
+│   │   │
+│   │   ├── App.jsx                    [Main Customer App]
+│   │   ├── AdminApp.jsx               [Admin Application]
+│   │   ├── CustomerApp.jsx            [Customer Application]
+│   │   ├── SellerApp.jsx              [Seller Application]
+│   │   ├── main.jsx                   [Customer Entry Point]
+│   │   ├── main-admin.jsx             [Admin Entry Point]
+│   │   ├── index.css                  [Global Styles]
+│   │   │
+│   │   ├── 📁 components/             [React Components - 80+ files]
+│   │   │   │
+│   │   │   ├── 🔐 Authentication
+│   │   │   │   ├── LoginScreen.jsx
+│   │   │   │   ├── SignUpScreen.jsx
+│   │   │   │   ├── AdminLoginScreen.jsx
+│   │   │   │   ├── ForgotPasswordScreen.jsx
+│   │   │   │   └── VerifyAccountScreen.jsx
+│   │   │   │
+│   │   │   ├── 👤 Seller Features
+│   │   │   │   ├── SellerDashboard.jsx
+│   │   │   │   ├── SellerVerification.jsx
+│   │   │   │   ├── ListProduct.jsx
+│   │   │   │   ├── ManageInventory.jsx
+│   │   │   │   ├── AuctionDashboard.jsx
+│   │   │   │   ├── SellerOrders.jsx
+│   │   │   │   ├── SellerOrderDetails.jsx
+│   │   │   │   ├── SellerWelcome.jsx
+│   │   │   │   ├── SellerApprovalSuccess.jsx
+│   │   │   │   ├── SellerVerificationFailed.jsx
+│   │   │   │   ├── SellerRejectionModal.jsx
+│   │   │   │   ├── SellerProtectedRoute.jsx
+│   │   │   │   └── SellerNotificationPanel.jsx
+│   │   │   │
+│   │   │   ├── 🛒 Customer Features
+│   │   │   │   ├── HomePage.jsx
+│   │   │   │   ├── ProductListingPage.jsx
+│   │   │   │   ├── ProductDetailPage.jsx
+│   │   │   │   ├── ShoppingCartPage.jsx
+│   │   │   │   ├── CheckoutPage.jsx
+│   │   │   │   ├── OrderConfirmationPage.jsx
+│   │   │   │   ├── TrackOrderPage.jsx
+│   │   │   │   ├── CustomerOrderDetailsPage.jsx
+│   │   │   │   └── CustomerOrderDetailsModal.jsx
+│   │   │   │
+│   │   │   ├── 🔨 Auction System
+│   │   │   │   ├── LiveAuctionsPage.jsx
+│   │   │   │   ├── AuctionDetailPage.jsx
+│   │   │   │   ├── PlaceBidModal.jsx
+│   │   │   │   ├── AuctionWinPage.jsx
+│   │   │   │   └── AuctionOrderExistsModal.jsx
+│   │   │   │
+│   │   │   ├── 🔄 Exchange System
+│   │   │   │   ├── ExchangePortal.jsx
+│   │   │   │   ├── ProductExchange.jsx
+│   │   │   │   ├── ExchangeChat.jsx
+│   │   │   │   ├── ExchangeOfferSent.jsx
+│   │   │   │   ├── ExchangeOfferResponse.jsx
+│   │   │   │   ├── ExchangeOfferExistsModal.jsx
+│   │   │   │   ├── SwapConfirmation.jsx
+│   │   │   │   ├── SwapNegotiation.jsx
+│   │   │   │   └── SwapSuccessful.jsx
+│   │   │   │
+│   │   │   ├── 🎫 Events
+│   │   │   │   ├── LiveEventsPage.jsx
+│   │   │   │   ├── EventDetailPage.jsx
+│   │   │   │   ├── EventCheckoutPage.jsx
+│   │   │   │   └── EventConfirmationPage.jsx
+│   │   │   │
+│   │   │   ├── 👥 Community
+│   │   │   │   ├── CommunityFeedPage.jsx
+│   │   │   │   ├── CreatePostModal.jsx
+│   │   │   │   └── DiscussionDetailPage.jsx
+│   │   │   │
+│   │   │   ├── 💝 Donations
+│   │   │   │   ├── DonationScreen.jsx
+│   │   │   │   ├── DonationDetailPage.jsx
+│   │   │   │   ├── DonationRequestDetailPage.jsx
+│   │   │   │   ├── DonationProductListing.jsx
+│   │   │   │   ├── DonorRequestsPage.jsx
+│   │   │   │   └── MyAcceptedDonationsPage.jsx
+│   │   │   │
+│   │   │   ├── 👨‍💼 Admin
+│   │   │   │   ├── AdminDashboard.jsx
+│   │   │   │   ├── AdminUserManagement.jsx
+│   │   │   │   ├── AdminProductVerification.jsx
+│   │   │   │   ├── AdminReviews.jsx
+│   │   │   │   ├── AdminAnalytics.jsx
+│   │   │   │   ├── AdminSettings.jsx
+│   │   │   │   ├── AdminDonationManagement.jsx
+│   │   │   │   ├── AdminExchangeProducts.jsx
+│   │   │   │   └── AdminDynamicStore.jsx
+│   │   │   │
+│   │   │   ├── ⚙️ Utilities
+│   │   │   │   ├── NotificationPanel.jsx
+│   │   │   │   ├── MessageInbox.jsx
+│   │   │   │   ├── ChatSupportPage.jsx
+│   │   │   │   ├── VRProductViewer.jsx
+│   │   │   │   ├── AddToCartModal.jsx
+│   │   │   │   ├── ProductReviewModal.jsx
+│   │   │   │   ├── UserReviewModal.jsx
+│   │   │   │   ├── ProductVerificationStatus.jsx
+│   │   │   │   ├── ProductPendingScreen.jsx
+│   │   │   │   ├── VerificationInProgress.jsx
+│   │   │   │   ├── VerificationRejected.jsx
+│   │   │   │   ├── AccountSettingsPage.jsx
+│   │   │   │   ├── UserProfile.jsx
+│   │   │   │   ├── Analytics.jsx
+│   │   │   │   ├── WriteReviewPage.jsx
+│   │   │   │   ├── RequestFormModal.jsx
+│   │   │   │   └── MarketplaceSuccess.jsx
+│   │   │   │
+│   │   ├── 📁 context/                [React Context]
+│   │   │   ├── AuthContext.jsx        [Authentication State]
+│   │   │   └── CartContext.jsx         [Cart State]
+│   │   │
+│   │   ├── 📁 services/                [API Services]
+│   │   │   ├── api.js                 [Main API Client]
+│   │   │   └── api.example.js         [API Example]
+│   │   │
+│   │   ├── 📁 utils/                  [Utilities]
+│   │   │   ├── auth.js                [Auth Helpers]
+│   │   │   ├── imageUtils.js          [Image Processing]
+│   │   │   ├── performance.js         [Performance Optimizations]
+│   │   │   └── toast.js               [Toast Notifications]
+│   │   │
+│   │   └── 📁 data/                   [Static/Mock Data]
+│   │       ├── adminSettingsData.json
+│   │       ├── analyticsData.json
+│   │       ├── dummyCredentials.json
+│   │       ├── flaggedContentData.json
+│   │       ├── orderDisputesData.json
+│   │       ├── products.json
+│   │       ├── productVerificationData.json
+│   │       ├── recentActivityData.json
+│   │       ├── systemLogsData.json
+│   │       └── userManagementData.json
+│   │
+│   ├── 📁 assets/                      [Static Assets]
+│   │   ├── app-logo.png
+│   │   ├── basketball-ball.svg
+│   │   ├── cart.png
+│   │   ├── fitness.png
+│   │   ├── football.png
+│   │   ├── login.png
+│   │   ├── notification.png
+│   │   ├── outdoor.png
+│   │   ├── profile.png
+│   │   ├── round-sports-cricket.png
+│   │   ├── running.png
+│   │   ├── signup.png
+│   │   └── tennis.png
+│   │
+│   ├── index.html                      [Main HTML Entry]
+│   ├── admin.html                      [Admin HTML Entry]
+│   ├── package.json                    [Frontend Dependencies]
+│   ├── vite.config.js                  [Vite Config (Customer)]
+│   ├── vite.config.admin.js           [Vite Config (Admin)]
+│   ├── tailwind.config.js              [Tailwind Config]
+│   ├── postcss.config.js               [PostCSS Config]
+│   └── README.md                       [Frontend Docs]
+│
+├── render.yaml                         [Render Deployment Config]
+├── render.yml                          [Render Deployment Config Alt]
+├── PROJECT_STRUCTURE.md                [This File - Detailed Structure]
+├── PROJECT_TREE.txt                    [Visual Tree Structure]
+└── README.md                           [Main Project Documentation]
+
+
+📊 STATISTICS
+=============
+• Backend Controllers: 20
+• Backend Models: 20
+• Backend Routes: 18
+• Frontend Components: 80+
+• Python Scripts: 5
+• Total Source Files: 150+
+
+
+🎯 KEY FEATURES
+===============
+✓ Multi-User System (Customer, Seller, Admin)
+✓ E-Commerce (Products, Cart, Orders)
+✓ Live Auctions
+✓ Product Exchange/Swapping
+✓ Sports Events Booking
+✓ Community Features
+✓ Donation System
+✓ AI Image Verification (YOLO11)
+✓ Real-time Chat with AI
+✓ Reviews & Ratings
+
+
+🔧 TECH STACK
+=============
+Backend:
+  • Node.js 18+ / Express.js
+  • MongoDB (Mongoose)
+  • Cloudinary
+  • Python 3.11 (AI/ML)
+  • YOLO11 / Ultralytics
+  • JWT Authentication
+  • Swagger API Docs
+
+Frontend:
+  • React 18
+  • Vite
+  • Tailwind CSS
+  • Axios
+  • SweetAlert2
+  • React Context API
+
+
+
+
+

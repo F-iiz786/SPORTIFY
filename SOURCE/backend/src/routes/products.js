@@ -1,0 +1,16 @@
+const express = require('express')
+const { auth, allowRoles } = require('../middlewares/auth')
+const { productUpload } = require('../utils/upload')
+const c = require('../controllers/productsController')
+const router = express.Router()
+router.get('/', c.list)
+router.get('/latest', auth, c.latest)
+router.get('/auctions', c.auctions)
+router.get('/auctions/:id', c.getAuctionProduct) // Get auction product details with bids
+router.get('/inventory', auth, allowRoles('seller'), c.inventory)
+router.get('/:id', c.getById)
+router.post('/', auth, allowRoles('seller'), productUpload.array('images', 10), c.create)
+router.put('/:id', auth, allowRoles('seller', 'admin'), productUpload.array('images', 10), c.update)
+router.put('/:id/stock', auth, allowRoles('seller'), c.updateStock)
+router.delete('/:id', auth, allowRoles('seller', 'admin'), c.remove)
+module.exports = router

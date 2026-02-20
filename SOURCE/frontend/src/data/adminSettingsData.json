@@ -1,0 +1,69 @@
+{
+  "general": {
+    "platformName": "SPORTIFY",
+    "platformEmail": "admin@sportify.com",
+    "platformPhone": "+92-300-123-4567",
+    "timezone": "Asia/Karachi",
+    "currency": "USD",
+    "language": "en",
+    "maintenanceMode": false
+  },
+  "security": {
+    "twoFactorAuth": false,
+    "sessionTimeout": 30,
+    "passwordMinLength": 8,
+    "requireStrongPassword": true,
+    "maxLoginAttempts": 5,
+    "lockoutDuration": 15,
+    "ipWhitelist": [],
+    "enableAuditLog": true
+  },
+  "notifications": {
+    "emailNotifications": true,
+    "smsNotifications": false,
+    "pushNotifications": true,
+    "productVerificationAlerts": true,
+    "userRegistrationAlerts": true,
+    "orderDisputeAlerts": true,
+    "systemErrorAlerts": true,
+    "dailyReports": true,
+    "weeklyReports": true
+  },
+  "verification": {
+    "autoVerifyProducts": false,
+    "requireProductImages": true,
+    "minProductImages": 2,
+    "maxProductImages": 10,
+    "requireSellerVerification": true,
+    "verificationTimeout": 48,
+    "autoApproveLowRisk": false
+  },
+  "payments": {
+    "paymentGateway": "stripe",
+    "commissionRate": 10,
+    "transactionFee": 2.5,
+    "minimumPayout": 50,
+    "payoutSchedule": "weekly",
+    "enableRefunds": true,
+    "refundProcessingTime": 5,
+    "currencyConversion": true
+  },
+  "features": {
+    "enableAuctions": true,
+    "enableExchange": true,
+    "enableVRView": true,
+    "enableLiveChat": true,
+    "enableReviews": true,
+    "enableRatings": true,
+    "enableWishlist": true,
+    "enableSocialLogin": true
+  },
+  "appearance": {
+    "primaryColor": "#8AD31D",
+    "logoUrl": "/assets/logo.png",
+    "faviconUrl": "/assets/favicon.ico",
+    "theme": "light",
+    "enableDarkMode": false
+  }
+}
+

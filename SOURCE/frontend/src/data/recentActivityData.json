@@ -1,0 +1,251 @@
+{
+  "activities": [
+    {
+      "id": "ACT001",
+      "time": "2 mins ago",
+      "action": "Product Verification",
+      "user": "Sarah Johnson",
+      "userEmail": "seller1@sportify.com",
+      "status": "Pending",
+      "statusColor": "bg-yellow-100 text-yellow-800",
+      "type": "product_verification",
+      "details": {
+        "userId": "U006",
+        "fullName": "Sarah Johnson",
+        "email": "seller1@sportify.com",
+        "username": "seller1",
+        "phone": "+92-3005678901",
+        "role": "seller",
+        "businessName": "Sports Gear Pro",
+        "businessAddress": "123 Main Street, Karachi, Pakistan",
+        "taxId": "TAX-12345",
+        "registrationDate": "2024-01-15",
+        "accountStatus": "Approved",
+        "verificationStatus": "Verified",
+        "productDetails": {
+          "productId": "PROD-001",
+          "productName": "Nike Air Max 270 Running Shoes",
+          "category": "Footwear",
+          "price": 129.99,
+          "quantity": 15,
+          "description": "Brand new Nike Air Max 270 running shoes. Size 10. Never worn, still in original box with tags.",
+          "submissionDate": "2024-02-14",
+          "images": [
+            "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+            "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+          ],
+          "specifications": {
+            "Brand": "Nike",
+            "Model": "Air Max 270",
+            "Size": "10",
+            "Color": "Black/White",
+            "Condition": "New"
+          }
+        },
+        "activityHistory": [
+          {
+            "date": "2024-02-14",
+            "time": "10:28 AM",
+            "action": "Product submitted for verification",
+            "performedBy": "Sarah Johnson"
+          },
+          {
+            "date": "2024-02-14",
+            "time": "10:30 AM",
+            "action": "Product received by admin",
+            "performedBy": "System"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT002",
+      "time": "15 mins ago",
+      "action": "User Report",
+      "user": "Mike Smith",
+      "userEmail": "customer1@sportify.com",
+      "status": "Resolved",
+      "statusColor": "bg-green-100 text-green-800",
+      "type": "user_report",
+      "details": {
+        "userId": "U001",
+        "fullName": "Mike Smith",
+        "email": "customer1@sportify.com",
+        "username": "customer1",
+        "phone": "+92-3001234567",
+        "role": "customer",
+        "registrationDate": "2024-01-10",
+        "accountStatus": "Active",
+        "reportDetails": {
+          "reportId": "REP-001",
+          "reportType": "Inappropriate Behavior",
+          "reportedBy": "Jane Smith",
+          "reportedDate": "2024-02-13",
+          "description": "User engaged in inappropriate behavior during messaging. Sent harassing messages to another user.",
+          "severity": "Medium",
+          "resolution": "User warned and placed on probation for 30 days. Messages reviewed and removed.",
+          "resolvedBy": "Admin User",
+          "resolvedDate": "2024-02-14",
+          "resolvedTime": "09:45 AM"
+        },
+        "userStats": {
+          "totalOrders": 12,
+          "totalSpent": 1245.50,
+          "reportsReceived": 1,
+          "reportsMade": 0,
+          "accountAge": "35 days"
+        },
+        "activityHistory": [
+          {
+            "date": "2024-02-13",
+            "time": "3:30 PM",
+            "action": "Report filed by Jane Smith",
+            "performedBy": "Jane Smith"
+          },
+          {
+            "date": "2024-02-14",
+            "time": "09:30 AM",
+            "action": "Report reviewed by admin",
+            "performedBy": "Admin User"
+          },
+          {
+            "date": "2024-02-14",
+            "time": "09:45 AM",
+            "action": "Report resolved - User warned",
+            "performedBy": "Admin User"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT003",
+      "time": "1 hour ago",
+      "action": "Content Flag",
+      "user": "Alex Brown",
+      "userEmail": "customer3@sportify.com",
+      "status": "Under Review",
+      "statusColor": "bg-blue-100 text-blue-800",
+      "type": "content_flag",
+      "details": {
+        "userId": "U003",
+        "fullName": "Alex Brown",
+        "email": "customer3@sportify.com",
+        "username": "customer3",
+        "phone": "+92-3003456789",
+        "role": "customer",
+        "registrationDate": "2024-01-20",
+        "accountStatus": "Active",
+        "flagDetails": {
+          "flagId": "FC003",
+          "contentType": "Review",
+          "contentId": "REV-003",
+          "flaggedBy": "Emily Davis",
+          "flaggedDate": "2024-02-12",
+          "reason": "Fake Review",
+          "description": "Review appears to be fake and written by the seller or their associates. Multiple suspicious reviews from this account.",
+          "priority": "Medium",
+          "content": {
+            "reviewText": "Best yoga mat ever! I've bought 10 of these! So amazing!",
+            "rating": 5,
+            "reviewerName": "Alex Brown",
+            "productName": "Yoga Mat Premium Quality",
+            "reviewDate": "2024-02-07"
+          },
+          "reviewStatus": "Under Review"
+        },
+        "userStats": {
+          "totalOrders": 8,
+          "totalSpent": 567.20,
+          "reviewsGiven": 12,
+          "flagsReceived": 1,
+          "accountAge": "25 days"
+        },
+        "activityHistory": [
+          {
+            "date": "2024-02-12",
+            "time": "1:45 PM",
+            "action": "Content flagged by Emily Davis",
+            "performedBy": "Emily Davis"
+          },
+          {
+            "date": "2024-02-13",
+            "time": "10:00 AM",
+            "action": "Flag assigned for review",
+            "performedBy": "System"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT004",
+      "time": "2 hours ago",
+      "action": "Dispute",
+      "user": "Emma Wilson",
+      "userEmail": "customer4@sportify.com",
+      "status": "Closed",
+      "statusColor": "bg-gray-100 text-gray-800",
+      "type": "dispute",
+      "details": {
+        "userId": "U004",
+        "fullName": "Emma Wilson",
+        "email": "customer4@sportify.com",
+        "username": "customer4",
+        "phone": "+92-3004567890",
+        "role": "customer",
+        "registrationDate": "2024-01-25",
+        "accountStatus": "Active",
+        "disputeDetails": {
+          "disputeId": "DISP-001",
+          "orderId": "ORD-12345",
+          "disputeType": "Product Quality",
+          "openedDate": "2024-02-10",
+          "closedDate": "2024-02-12",
+          "status": "Closed",
+          "resolution": "Refund issued to customer. Product returned to seller.",
+          "description": "Customer received product that was damaged. Product did not match description. Customer requested refund.",
+          "sellerName": "Sports Gear Pro",
+          "productName": "Wilson Tennis Racket",
+          "orderAmount": 89.99,
+          "refundAmount": 89.99,
+          "resolvedBy": "Admin User",
+          "resolvedDate": "2024-02-12",
+          "resolvedTime": "4:30 PM"
+        },
+        "userStats": {
+          "totalOrders": 15,
+          "totalSpent": 2345.80,
+          "disputesOpened": 1,
+          "disputesWon": 1,
+          "accountAge": "20 days"
+        },
+        "activityHistory": [
+          {
+            "date": "2024-02-10",
+            "time": "2:15 PM",
+            "action": "Dispute opened by customer",
+            "performedBy": "Emma Wilson"
+          },
+          {
+            "date": "2024-02-11",
+            "time": "10:00 AM",
+            "action": "Seller response received",
+            "performedBy": "Sports Gear Pro"
+          },
+          {
+            "date": "2024-02-12",
+            "time": "4:00 PM",
+            "action": "Admin review started",
+            "performedBy": "Admin User"
+          },
+          {
+            "date": "2024-02-12",
+            "time": "4:30 PM",
+            "action": "Dispute resolved - Refund issued",
+            "performedBy": "Admin User"
+          }
+        ]
+      }
+    }
+  ]
+}
+

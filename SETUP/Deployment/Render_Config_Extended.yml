@@ -1,0 +1,71 @@
+services:
+  # Backend API Service (Node.js)
+  # Swagger API Documentation available at: https://sportify-backend.onrender.com/api-docs
+  - type: web
+    name: sportify-backend
+    env: node
+    region: oregon
+    plan: starter
+    rootDir: SOURCE/backend
+    buildCommand: chmod +x build.sh && ./build.sh || (npm install && (python3 -m pip install --user -r requirements-python.txt || python -m pip install --user -r requirements-python.txt || pip3 install --user -r requirements-python.txt || pip install --user -r requirements-python.txt || echo "Python dependencies installation failed - continuing anyway"))
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+
+      # MongoDB
+      - key: MONGODB_URI
+        sync: false
+
+      # JWT
+      - key: JWT_SECRET
+        sync: false
+      - key: JWT_EXPIRES_IN
+        value: 7d
+
+      # CORS (automatically set from frontend service)
+      - key: CORS_ORIGIN
+        fromService:
+          type: web
+          name: sportify-frontend
+          property: host
+
+      # Upload settings
+      - key: UPLOAD_PROVIDER
+        value: cloudinary
+      - key: UPLOAD_DIR
+        value: uploads
+
+      # Cloudinary
+      - key: CLOUDINARY_CLOUD_NAME
+        value: thugish
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: CLOUDINARY_UPLOAD_PRESET
+        value: THUGISH
+      - key: CLOUDINARY_BASE_FOLDER
+        value: sportify
+
+      # Ticketmaster
+      - key: TICKETMASTER_API_KEY
+        sync: false
+
+  # Frontend Service (React + Vite)
+  - type: web
+    name: sportify-frontend
+    env: node
+    region: oregon
+    plan: starter
+    rootDir: SOURCE/frontend
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # VITE_API_BASE_URL must be set in Render dashboard with your backend URL
+      # Example: https://sportify-backend.onrender.com
+      - key: VITE_API_BASE_URL
+        sync: false

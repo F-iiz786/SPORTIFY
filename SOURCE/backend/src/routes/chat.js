@@ -1,0 +1,12 @@
+const express = require('express')
+const { auth } = require('../middlewares/auth')
+const c = require('../controllers/chatController')
+const r = express.Router()
+r.post('/conversations', auth, c.getOrCreateConversation)
+r.get('/conversations', auth, c.listConversations)
+r.get('/conversations/:conversationId/messages', auth, c.conversationMessages)
+r.delete('/conversations/:id', auth, c.deleteConversation)
+r.post('/messages/mark-all-read', auth, c.markAllRead)
+r.post('/messages', auth, c.sendMessage)
+r.post('/ai/generate-response', auth, c.generateAIResponse)
+module.exports = r

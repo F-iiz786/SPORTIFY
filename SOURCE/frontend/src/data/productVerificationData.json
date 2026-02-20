@@ -1,0 +1,196 @@
+{
+  "pendingVerifications": [
+    {
+      "id": "PV001",
+      "productName": "Nike Air Max 270 Running Shoes",
+      "sellerName": "Mike Johnson",
+      "sellerEmail": "seller1@sportify.com",
+      "category": "Footwear",
+      "price": 129.99,
+      "condition": "New",
+      "submittedDate": "2024-02-10",
+      "submittedTime": "10:30 AM",
+      "status": "pending",
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+      ],
+      "description": "Brand new Nike Air Max 270 running shoes. Size 10. Never worn, still in original box with tags.",
+      "brand": "Nike",
+      "specifications": {
+        "size": "10",
+        "color": "Black/White",
+        "material": "Mesh and Synthetic",
+        "condition": "New"
+      },
+      "verificationNotes": ""
+    },
+    {
+      "id": "PV002",
+      "productName": "Wilson Pro Staff Tennis Racket",
+      "sellerName": "Sarah Williams",
+      "sellerEmail": "seller2@sportify.com",
+      "category": "Tennis",
+      "price": 89.99,
+      "condition": "Like New",
+      "submittedDate": "2024-02-11",
+      "submittedTime": "2:15 PM",
+      "status": "pending",
+      "images": [
+        "https://images.unsplash.com/photo-1622163642992-1d3f7f5e5c3f?w=400",
+        "https://images.unsplash.com/photo-1622163642992-1d3f7f5e5c3f?w=400"
+      ],
+      "description": "Professional tennis racket used only a few times. Excellent condition, no scratches. Includes original cover.",
+      "brand": "Wilson",
+      "specifications": {
+        "weight": "300g",
+        "grip": "4 3/8",
+        "stringTension": "55 lbs",
+        "condition": "Like New"
+      },
+      "verificationNotes": ""
+    },
+    {
+      "id": "PV003",
+      "productName": "Adidas Predator Football Cleats",
+      "sellerName": "David Wilson",
+      "sellerEmail": "seller3@sportify.com",
+      "category": "Football",
+      "price": 79.99,
+      "condition": "Good",
+      "submittedDate": "2024-02-12",
+      "submittedTime": "9:45 AM",
+      "status": "pending",
+      "images": [
+        "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400",
+        "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400"
+      ],
+      "description": "Used football cleats in good condition. Some wear on the sole but upper is intact. Size 9.",
+      "brand": "Adidas",
+      "specifications": {
+        "size": "9",
+        "color": "Black/Red",
+        "type": "Firm Ground",
+        "condition": "Good"
+      },
+      "verificationNotes": ""
+    },
+    {
+      "id": "PV004",
+      "productName": "Basketball - Official Size 7",
+      "sellerName": "Lisa Anderson",
+      "sellerEmail": "seller4@sportify.com",
+      "category": "Basketball",
+      "price": 24.99,
+      "condition": "New",
+      "submittedDate": "2024-02-13",
+      "submittedTime": "4:20 PM",
+      "status": "pending",
+      "images": [
+        "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400"
+      ],
+      "description": "Brand new official size 7 basketball. Still in packaging. Perfect for indoor and outdoor use.",
+      "brand": "Spalding",
+      "specifications": {
+        "size": "7",
+        "material": "Composite Leather",
+        "weight": "22 oz",
+        "condition": "New"
+      },
+      "verificationNotes": ""
+    },
+    {
+      "id": "PV005",
+      "productName": "Yoga Mat Premium Quality",
+      "sellerName": "Mike Johnson",
+      "sellerEmail": "seller1@sportify.com",
+      "category": "Fitness",
+      "price": 34.99,
+      "condition": "New",
+      "submittedDate": "2024-02-14",
+      "submittedTime": "11:30 AM",
+      "status": "pending",
+      "images": [
+        "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400"
+      ],
+      "description": "High-quality yoga mat, 6mm thickness. Non-slip surface. Brand new with carry strap included.",
+      "brand": "Gaiam",
+      "specifications": {
+        "length": "72 inches",
+        "width": "24 inches",
+        "thickness": "6mm",
+        "condition": "New"
+      },
+      "verificationNotes": ""
+    },
+    {
+      "id": "PV006",
+      "productName": "Cricket Bat - English Willow",
+      "sellerName": "David Wilson",
+      "sellerEmail": "seller3@sportify.com",
+      "category": "Cricket",
+      "price": 149.99,
+      "condition": "Like New",
+      "submittedDate": "2024-02-14",
+      "submittedTime": "3:15 PM",
+      "status": "pending",
+      "images": [
+        "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400"
+      ],
+      "description": "Professional grade cricket bat made from English willow. Used in 3 matches only. Excellent condition.",
+      "brand": "Kookaburra",
+      "specifications": {
+        "size": "SH (Short Handle)",
+        "weight": "2lb 10oz",
+        "grade": "English Willow",
+        "condition": "Like New"
+      },
+      "verificationNotes": ""
+    }
+  ],
+  "verifiedProducts": [
+    {
+      "id": "PV007",
+      "productName": "Running Shorts - Nike Dri-FIT",
+      "sellerName": "Sarah Williams",
+      "sellerEmail": "seller2@sportify.com",
+      "category": "Apparel",
+      "price": 29.99,
+      "condition": "New",
+      "submittedDate": "2024-02-08",
+      "verifiedDate": "2024-02-09",
+      "status": "verified",
+      "verifiedBy": "Admin User"
+    },
+    {
+      "id": "PV008",
+      "productName": "Golf Club Set - 14 Pieces",
+      "sellerName": "Lisa Anderson",
+      "sellerEmail": "seller4@sportify.com",
+      "category": "Golf",
+      "price": 299.99,
+      "condition": "Good",
+      "submittedDate": "2024-02-07",
+      "verifiedDate": "2024-02-08",
+      "status": "verified",
+      "verifiedBy": "Admin User"
+    }
+  ],
+  "rejectedProducts": [
+    {
+      "id": "PV009",
+      "productName": "Tennis Shoes - Counterfeit",
+      "sellerName": "Mike Johnson",
+      "sellerEmail": "seller1@sportify.com",
+      "category": "Footwear",
+      "price": 49.99,
+      "condition": "New",
+      "submittedDate": "2024-02-05",
+      "rejectedDate": "2024-02-06",
+      "status": "rejected",
+      "rejectedBy": "Admin User",
+      "rejectionReason": "Product appears to be counterfeit. Brand authenticity cannot be verified."
+    }
+  ]
+}
+

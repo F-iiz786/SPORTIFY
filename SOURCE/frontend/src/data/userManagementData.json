@@ -1,0 +1,139 @@
+{
+  "pendingUsers": [
+    {
+      "id": "U001",
+      "fullName": "John Smith",
+      "email": "john.smith@example.com",
+      "username": "johnsmith",
+      "phone": "+92-3001111111",
+      "role": "customer",
+      "status": "pending",
+      "registrationDate": "2024-02-10",
+      "verificationDocuments": [],
+      "notes": "New customer registration"
+    },
+    {
+      "id": "U002",
+      "fullName": "Emma Davis",
+      "email": "emma.davis@example.com",
+      "username": "emmadavis",
+      "phone": "+92-3002222222",
+      "role": "seller",
+      "status": "pending",
+      "registrationDate": "2024-02-11",
+      "verificationDocuments": [
+        {
+          "type": "ID Card",
+          "url": "https://via.placeholder.com/400?text=ID+Card"
+        },
+        {
+          "type": "Business License",
+          "url": "https://via.placeholder.com/400?text=Business+License"
+        }
+      ],
+      "businessName": "Sports Gear Pro",
+      "businessAddress": "123 Main Street, Karachi",
+      "taxId": "TAX-12345",
+      "notes": "Seller application with business documents"
+    },
+    {
+      "id": "U003",
+      "fullName": "Michael Brown",
+      "email": "michael.brown@example.com",
+      "username": "michaelbrown",
+      "phone": "+92-3003333333",
+      "role": "customer",
+      "status": "pending",
+      "registrationDate": "2024-02-12",
+      "verificationDocuments": [],
+      "notes": "Customer account pending verification"
+    },
+    {
+      "id": "U004",
+      "fullName": "Sophia Wilson",
+      "email": "sophia.wilson@example.com",
+      "username": "sophiawilson",
+      "phone": "+92-3004444444",
+      "role": "seller",
+      "status": "pending",
+      "registrationDate": "2024-02-13",
+      "verificationDocuments": [
+        {
+          "type": "ID Card",
+          "url": "https://via.placeholder.com/400?text=ID+Card"
+        },
+        {
+          "type": "Business Registration",
+          "url": "https://via.placeholder.com/400?text=Business+Registration"
+        },
+        {
+          "type": "Bank Statement",
+          "url": "https://via.placeholder.com/400?text=Bank+Statement"
+        }
+      ],
+      "businessName": "Wilson Sports Store",
+      "businessAddress": "456 Sports Avenue, Lahore",
+      "taxId": "TAX-67890",
+      "notes": "Complete seller documentation provided"
+    },
+    {
+      "id": "U005",
+      "fullName": "David Lee",
+      "email": "david.lee@example.com",
+      "username": "davidlee",
+      "phone": "+92-3005555555",
+      "role": "customer",
+      "status": "pending",
+      "registrationDate": "2024-02-14",
+      "verificationDocuments": [],
+      "notes": "New customer signup"
+    }
+  ],
+  "approvedUsers": [
+    {
+      "id": "U006",
+      "fullName": "Sarah Johnson",
+      "email": "seller1@sportify.com",
+      "username": "seller1",
+      "phone": "+92-3005678901",
+      "role": "seller",
+      "status": "approved",
+      "registrationDate": "2024-01-15",
+      "approvedDate": "2024-01-16",
+      "approvedBy": "Admin User",
+      "businessName": "Johnson Sports Equipment",
+      "businessAddress": "789 Commerce Road, Islamabad",
+      "taxId": "TAX-11111"
+    },
+    {
+      "id": "U007",
+      "fullName": "John Doe",
+      "email": "customer1@sportify.com",
+      "username": "customer1",
+      "phone": "+92-3001234567",
+      "role": "customer",
+      "status": "approved",
+      "registrationDate": "2024-01-10",
+      "approvedDate": "2024-01-10",
+      "approvedBy": "Admin User"
+    }
+  ],
+  "rejectedUsers": [
+    {
+      "id": "U008",
+      "fullName": "Robert Taylor",
+      "email": "robert.taylor@example.com",
+      "username": "roberttaylor",
+      "phone": "+92-3006666666",
+      "role": "seller",
+      "status": "rejected",
+      "registrationDate": "2024-02-05",
+      "rejectedDate": "2024-02-06",
+      "rejectedBy": "Admin User",
+      "rejectionReason": "Incomplete business documentation. Missing tax identification number.",
+      "businessName": "Taylor Sports",
+      "businessAddress": "321 Market Street, Rawalpindi"
+    }
+  ]
+}
+

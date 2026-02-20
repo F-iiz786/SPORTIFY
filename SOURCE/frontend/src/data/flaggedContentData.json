@@ -1,0 +1,223 @@
+{
+  "flaggedItems": [
+    {
+      "id": "FC001",
+      "type": "product",
+      "title": "Nike Air Max 270 Running Shoes",
+      "contentId": "PROD-001",
+      "flaggedBy": "customer1@sportify.com",
+      "flaggedByName": "John Doe",
+      "flaggedDate": "2024-02-14",
+      "flaggedTime": "10:30 AM",
+      "reason": "Inappropriate Content",
+      "description": "Product description contains offensive language and inappropriate content.",
+      "status": "pending",
+      "priority": "high",
+      "content": {
+        "productName": "Nike Air Max 270 Running Shoes",
+        "sellerName": "Sports Gear Pro",
+        "price": 129.99,
+        "description": "Brand new Nike Air Max 270 running shoes. Size 10. Never worn, still in original box with tags.",
+        "images": ["https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"]
+      },
+      "adminNotes": "",
+      "resolvedBy": null,
+      "resolvedDate": null
+    },
+    {
+      "id": "FC002",
+      "type": "review",
+      "title": "Review on Wilson Tennis Racket",
+      "contentId": "REV-002",
+      "flaggedBy": "customer2@sportify.com",
+      "flaggedByName": "Jane Smith",
+      "flaggedDate": "2024-02-13",
+      "flaggedTime": "2:15 PM",
+      "reason": "Spam",
+      "description": "This review appears to be spam and contains promotional links.",
+      "status": "pending",
+      "priority": "medium",
+      "content": {
+        "reviewText": "Check out my website for more deals! www.spamlink.com Great product though!",
+        "rating": 5,
+        "reviewerName": "Unknown User",
+        "productName": "Wilson Pro Staff Tennis Racket",
+        "reviewDate": "2024-02-12"
+      },
+      "adminNotes": "",
+      "resolvedBy": null,
+      "resolvedDate": null
+    },
+    {
+      "id": "FC003",
+      "type": "user_profile",
+      "title": "User Profile Content",
+      "contentId": "USER-003",
+      "flaggedBy": "customer3@sportify.com",
+      "flaggedByName": "Alex Brown",
+      "flaggedDate": "2024-02-12",
+      "flaggedTime": "9:45 AM",
+      "reason": "Misleading Information",
+      "description": "User profile contains false information and misleading business details.",
+      "status": "under_review",
+      "priority": "high",
+      "content": {
+        "userName": "seller_fake",
+        "profileName": "Fake Sports Store",
+        "bio": "We are the #1 supplier in the world! Trust us!",
+        "businessInfo": "Registered business with all certifications"
+      },
+      "adminNotes": "Verified business information is missing. Requesting documentation.",
+      "resolvedBy": null,
+      "resolvedDate": null
+    },
+    {
+      "id": "FC004",
+      "type": "product",
+      "title": "Adidas Predator Football Cleats",
+      "contentId": "PROD-004",
+      "flaggedBy": "customer4@sportify.com",
+      "flaggedByName": "Emily Davis",
+      "flaggedDate": "2024-02-11",
+      "flaggedTime": "4:20 PM",
+      "reason": "Counterfeit Product",
+      "description": "Product appears to be counterfeit. Images show signs of fake branding.",
+      "status": "pending",
+      "priority": "high",
+      "content": {
+        "productName": "Adidas Predator Football Cleats",
+        "sellerName": "Wilson Sports Store",
+        "price": 79.99,
+        "description": "Used football cleats in good condition. Some wear on the sole but upper is intact. Size 9.",
+        "images": ["https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400"]
+      },
+      "adminNotes": "",
+      "resolvedBy": null,
+      "resolvedDate": null
+    },
+    {
+      "id": "FC005",
+      "type": "review",
+      "title": "Review on Basketball Shoes",
+      "contentId": "REV-005",
+      "flaggedBy": "customer1@sportify.com",
+      "flaggedByName": "John Doe",
+      "flaggedDate": "2024-02-10",
+      "flaggedTime": "11:30 AM",
+      "reason": "Harassment",
+      "description": "Review contains harassing language and personal attacks.",
+      "status": "resolved",
+      "priority": "high",
+      "content": {
+        "reviewText": "This seller is terrible! Stay away! They are scammers and liars!",
+        "rating": 1,
+        "reviewerName": "Angry Customer",
+        "productName": "Nike Basketball Shoes",
+        "reviewDate": "2024-02-09"
+      },
+      "adminNotes": "Review removed. Violates community guidelines.",
+      "resolvedBy": "Admin User",
+      "resolvedDate": "2024-02-10",
+      "resolution": "Review removed and user warned"
+    },
+    {
+      "id": "FC006",
+      "type": "product",
+      "title": "Cricket Bat - English Willow",
+      "contentId": "PROD-005",
+      "flaggedBy": "customer2@sportify.com",
+      "flaggedByName": "Jane Smith",
+      "flaggedDate": "2024-02-09",
+      "flaggedTime": "3:15 PM",
+      "reason": "Wrong Category",
+      "description": "Product is listed in the wrong category. Should be in Cricket but listed under Football.",
+      "status": "resolved",
+      "priority": "low",
+      "content": {
+        "productName": "Cricket Bat - English Willow",
+        "sellerName": "Cricket Zone",
+        "price": 149.99,
+        "description": "Professional grade cricket bat made from English willow.",
+        "images": ["https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400"]
+      },
+      "adminNotes": "Category corrected. Product moved to Cricket category.",
+      "resolvedBy": "Admin User",
+      "resolvedDate": "2024-02-09",
+      "resolution": "Category corrected"
+    },
+    {
+      "id": "FC007",
+      "type": "review",
+      "title": "Review on Yoga Mat",
+      "contentId": "REV-007",
+      "flaggedBy": "customer3@sportify.com",
+      "flaggedByName": "Alex Brown",
+      "flaggedDate": "2024-02-08",
+      "flaggedTime": "1:45 PM",
+      "reason": "Fake Review",
+      "description": "Review appears to be fake and written by the seller or their associates.",
+      "status": "pending",
+      "priority": "medium",
+      "content": {
+        "reviewText": "Best yoga mat ever! I've bought 10 of these! So amazing!",
+        "rating": 5,
+        "reviewerName": "Happy Customer",
+        "productName": "Yoga Mat Premium Quality",
+        "reviewDate": "2024-02-07"
+      },
+      "adminNotes": "",
+      "resolvedBy": null,
+      "resolvedDate": null
+    },
+    {
+      "id": "FC008",
+      "type": "user_profile",
+      "title": "User Profile Image",
+      "contentId": "USER-008",
+      "flaggedBy": "customer4@sportify.com",
+      "flaggedByName": "Emily Davis",
+      "flaggedDate": "2024-02-07",
+      "flaggedTime": "5:30 PM",
+      "reason": "Inappropriate Image",
+      "description": "User profile picture contains inappropriate content.",
+      "status": "resolved",
+      "priority": "high",
+      "content": {
+        "userName": "user_problematic",
+        "profileName": "Problem User",
+        "profileImage": "https://via.placeholder.com/200?text=Inappropriate"
+      },
+      "adminNotes": "Profile image removed. User notified to upload appropriate image.",
+      "resolvedBy": "Admin User",
+      "resolvedDate": "2024-02-07",
+      "resolution": "Image removed and user warned"
+    }
+  ],
+  "statistics": {
+    "totalFlagged": 8,
+    "pending": 4,
+    "underReview": 1,
+    "resolved": 3,
+    "byType": {
+      "product": 4,
+      "review": 3,
+      "user_profile": 2
+    },
+    "byReason": {
+      "Inappropriate Content": 1,
+      "Spam": 1,
+      "Misleading Information": 1,
+      "Counterfeit Product": 1,
+      "Harassment": 1,
+      "Wrong Category": 1,
+      "Fake Review": 1,
+      "Inappropriate Image": 1
+    },
+    "byPriority": {
+      "high": 4,
+      "medium": 2,
+      "low": 1
+    }
+  }
+}
+

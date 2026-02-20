@@ -1,0 +1,10 @@
+const express = require('express')
+const { auth } = require('../middlewares/auth')
+const c = require('../controllers/cartController')
+const router = express.Router()
+router.get('/', auth, c.getCart)
+router.post('/items', auth, c.addItem)
+router.put('/items/:itemId', auth, c.updateItem)
+router.delete('/items/:itemId', auth, c.removeItem)
+router.delete('/', auth, c.clear)
+module.exports = router

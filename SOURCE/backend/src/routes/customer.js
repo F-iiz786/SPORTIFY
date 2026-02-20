@@ -1,0 +1,18 @@
+const express = require('express')
+const { auth } = require('../middlewares/auth')
+const c = require('../controllers/customerController')
+const router = express.Router()
+router.get('/profile', auth, c.profile)
+router.put('/profile', auth, c.updateProfile)
+router.get('/dashboard', auth, c.dashboard)
+router.get('/verify-status', auth, c.verifyStatus)
+router.get('/favorites', auth, c.favorites)
+router.get('/products', c.browseProducts)
+router.get('/products/:id', c.getProduct)
+router.get('/recommendations', auth, c.recommendations)
+router.get('/top-contributors', c.getTopContributors)
+// Delete customer account and all related data
+router.delete('/account', auth, c.deleteAccount)
+// Geocoding endpoint (public, no auth required)
+router.get('/geocode', require('../controllers/geocodingController').geocode)
+module.exports = router

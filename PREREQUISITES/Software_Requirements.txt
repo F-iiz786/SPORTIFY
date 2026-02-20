@@ -1,0 +1,14 @@
+SPORTIFY - Software Requirements
+
+Required
+- Node.js (LTS recommended) and npm
+- Python (for AI/YOLO scripts, if used)
+- MongoDB (local or hosted) for the backend database
+
+Optional (Local development convenience)
+- Git
+- VS Code or any IDE
+
+Project Dependency Manifests
+- Backend: PREREQUISITES\Dependencies\backend_package.json, backend_requirements.txt
+- Frontend: PREREQUISITES\Dependencies\frontend_package.json

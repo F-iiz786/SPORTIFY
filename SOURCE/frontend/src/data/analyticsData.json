@@ -1,0 +1,251 @@
+{
+  "overview": {
+    "totalUsers": 2847,
+    "totalSellers": 342,
+    "totalCustomers": 2505,
+    "totalRevenue": 1245678,
+    "totalOrders": 8967,
+    "averageOrderValue": 138.92,
+    "activeProducts": 3456,
+    "pendingVerifications": 156,
+    "monthlyGrowth": {
+      "users": 12.5,
+      "revenue": 18.3,
+      "orders": 15.7
+    }
+  },
+  "revenue": {
+    "daily": [
+      { "date": "2024-02-01", "revenue": 45230, "orders": 324 },
+      { "date": "2024-02-02", "revenue": 48920, "orders": 351 },
+      { "date": "2024-02-03", "revenue": 52100, "orders": 378 },
+      { "date": "2024-02-04", "revenue": 46890, "orders": 337 },
+      { "date": "2024-02-05", "revenue": 54320, "orders": 392 },
+      { "date": "2024-02-06", "revenue": 51230, "orders": 368 },
+      { "date": "2024-02-07", "revenue": 48950, "orders": 352 },
+      { "date": "2024-02-08", "revenue": 55670, "orders": 401 },
+      { "date": "2024-02-09", "revenue": 52340, "orders": 376 },
+      { "date": "2024-02-10", "revenue": 54120, "orders": 389 },
+      { "date": "2024-02-11", "revenue": 49890, "orders": 359 },
+      { "date": "2024-02-12", "revenue": 56780, "orders": 408 },
+      { "date": "2024-02-13", "revenue": 53450, "orders": 384 },
+      { "date": "2024-02-14", "revenue": 58920, "orders": 424 }
+    ],
+    "monthly": [
+      { "month": "Aug 2023", "revenue": 892000, "orders": 6420 },
+      { "month": "Sep 2023", "revenue": 945000, "orders": 6810 },
+      { "month": "Oct 2023", "revenue": 1023000, "orders": 7360 },
+      { "month": "Nov 2023", "revenue": 1185000, "orders": 8530 },
+      { "month": "Dec 2023", "revenue": 1356000, "orders": 9760 },
+      { "month": "Jan 2024", "revenue": 1123000, "orders": 8080 },
+      { "month": "Feb 2024", "revenue": 1245678, "orders": 8967 }
+    ]
+  },
+  "userGrowth": {
+    "daily": [
+      { "date": "2024-02-01", "newUsers": 45, "newSellers": 6, "newCustomers": 39 },
+      { "date": "2024-02-02", "newUsers": 52, "newSellers": 8, "newCustomers": 44 },
+      { "date": "2024-02-03", "newUsers": 48, "newSellers": 5, "newCustomers": 43 },
+      { "date": "2024-02-04", "newUsers": 61, "newSellers": 9, "newCustomers": 52 },
+      { "date": "2024-02-05", "newUsers": 55, "newSellers": 7, "newCustomers": 48 },
+      { "date": "2024-02-06", "newUsers": 49, "newSellers": 6, "newCustomers": 43 },
+      { "date": "2024-02-07", "newUsers": 57, "newSellers": 8, "newCustomers": 49 },
+      { "date": "2024-02-08", "newUsers": 63, "newSellers": 10, "newCustomers": 53 },
+      { "date": "2024-02-09", "newUsers": 51, "newSellers": 7, "newCustomers": 44 },
+      { "date": "2024-02-10", "newUsers": 58, "newSellers": 9, "newCustomers": 49 },
+      { "date": "2024-02-11", "newUsers": 54, "newSellers": 6, "newCustomers": 48 },
+      { "date": "2024-02-12", "newUsers": 62, "newSellers": 11, "newCustomers": 51 },
+      { "date": "2024-02-13", "newUsers": 56, "newSellers": 8, "newCustomers": 48 },
+      { "date": "2024-02-14", "newUsers": 64, "newSellers": 10, "newCustomers": 54 }
+    ],
+    "monthly": [
+      { "month": "Aug 2023", "newUsers": 1250, "newSellers": 145, "newCustomers": 1105 },
+      { "month": "Sep 2023", "newUsers": 1380, "newSellers": 162, "newCustomers": 1218 },
+      { "month": "Oct 2023", "newUsers": 1520, "newSellers": 178, "newCustomers": 1342 },
+      { "month": "Nov 2023", "newUsers": 1680, "newSellers": 195, "newCustomers": 1485 },
+      { "month": "Dec 2023", "newUsers": 1850, "newSellers": 215, "newCustomers": 1635 },
+      { "month": "Jan 2024", "newUsers": 1720, "newSellers": 198, "newCustomers": 1522 },
+      { "month": "Feb 2024", "newUsers": 1890, "newSellers": 220, "newCustomers": 1670 }
+    ]
+  },
+  "categoryPerformance": [
+    {
+      "category": "Football",
+      "revenue": 245670,
+      "orders": 1845,
+      "products": 567,
+      "growth": 15.2,
+      "topProducts": [
+        { "name": "Nike Air Max Cleats", "sales": 45230, "orders": 234 },
+        { "name": "Adidas Predator", "sales": 38920, "orders": 201 },
+        { "name": "Football Jerseys", "sales": 34210, "orders": 189 }
+      ]
+    },
+    {
+      "category": "Cricket",
+      "revenue": 198450,
+      "orders": 1423,
+      "products": 432,
+      "growth": 12.8,
+      "topProducts": [
+        { "name": "English Willow Bat", "sales": 52340, "orders": 178 },
+        { "name": "Cricket Pads", "sales": 31200, "orders": 145 },
+        { "name": "Cricket Gloves", "sales": 28900, "orders": 134 }
+      ]
+    },
+    {
+      "category": "Basketball",
+      "revenue": 167890,
+      "orders": 1234,
+      "products": 345,
+      "growth": 18.5,
+      "topProducts": [
+        { "name": "Nike Basketball Shoes", "sales": 41230, "orders": 198 },
+        { "name": "Basketball Jerseys", "sales": 34560, "orders": 167 },
+        { "name": "Basketball", "sales": 28900, "orders": 145 }
+      ]
+    },
+    {
+      "category": "Tennis",
+      "revenue": 134560,
+      "orders": 987,
+      "products": 278,
+      "growth": 9.3,
+      "topProducts": [
+        { "name": "Wilson Tennis Racket", "sales": 38920, "orders": 156 },
+        { "name": "Tennis Shoes", "sales": 32450, "orders": 142 },
+        { "name": "Tennis Balls", "sales": 28900, "orders": 134 }
+      ]
+    },
+    {
+      "category": "Running",
+      "revenue": 156780,
+      "orders": 1156,
+      "products": 389,
+      "growth": 21.4,
+      "topProducts": [
+        { "name": "Running Shoes", "sales": 52340, "orders": 234 },
+        { "name": "Running Shorts", "sales": 41230, "orders": 189 },
+        { "name": "Running Watch", "sales": 38900, "orders": 178 }
+      ]
+    },
+    {
+      "category": "Fitness",
+      "revenue": 123450,
+      "orders": 912,
+      "products": 456,
+      "growth": 14.7,
+      "topProducts": [
+        { "name": "Yoga Mat", "sales": 34560, "orders": 167 },
+        { "name": "Dumbbells", "sales": 31200, "orders": 145 },
+        { "name": "Resistance Bands", "sales": 28900, "orders": 134 }
+      ]
+    }
+  ],
+  "topSellers": [
+    {
+      "sellerName": "Sports Gear Pro",
+      "sellerId": "S001",
+      "revenue": 156780,
+      "orders": 1234,
+      "products": 89,
+      "rating": 4.8,
+      "growth": 18.5
+    },
+    {
+      "sellerName": "Wilson Sports Store",
+      "sellerId": "S002",
+      "revenue": 134560,
+      "orders": 987,
+      "products": 67,
+      "rating": 4.9,
+      "growth": 15.2
+    },
+    {
+      "sellerName": "Nike Official Store",
+      "sellerId": "S003",
+      "revenue": 123450,
+      "orders": 912,
+      "products": 78,
+      "rating": 4.7,
+      "growth": 12.3
+    },
+    {
+      "sellerName": "Adidas Sports Hub",
+      "sellerId": "S004",
+      "revenue": 112340,
+      "orders": 856,
+      "products": 65,
+      "rating": 4.8,
+      "growth": 16.7
+    },
+    {
+      "sellerName": "Cricket Zone",
+      "sellerId": "S005",
+      "revenue": 98760,
+      "orders": 723,
+      "products": 54,
+      "rating": 4.6,
+      "growth": 11.4
+    }
+  ],
+  "userEngagement": {
+    "dailyActiveUsers": 2345,
+    "weeklyActiveUsers": 4567,
+    "monthlyActiveUsers": 8245,
+    "averageSessionDuration": "12:34",
+    "pageViews": 156780,
+    "bounceRate": 23.4,
+    "conversionRate": 3.2,
+    "retentionRate": 67.8
+  },
+  "orderStatus": {
+    "completed": 7567,
+    "pending": 892,
+    "processing": 456,
+    "cancelled": 52
+  },
+  "reports": [
+    {
+      "id": "R001",
+      "title": "Monthly Revenue Report - February 2024",
+      "type": "Revenue",
+      "generatedDate": "2024-02-15",
+      "period": "February 2024",
+      "summary": "Total revenue of $1,245,678 with 8,967 orders"
+    },
+    {
+      "id": "R002",
+      "title": "User Growth Analysis - Q1 2024",
+      "type": "User Growth",
+      "generatedDate": "2024-02-14",
+      "period": "Q1 2024",
+      "summary": "2,847 total users with 12.5% monthly growth"
+    },
+    {
+      "id": "R003",
+      "title": "Category Performance Report",
+      "type": "Category Analytics",
+      "generatedDate": "2024-02-13",
+      "period": "Last 30 Days",
+      "summary": "Football leading with $245,670 revenue"
+    },
+    {
+      "id": "R004",
+      "title": "Top Sellers Performance",
+      "type": "Seller Analytics",
+      "generatedDate": "2024-02-12",
+      "period": "Last 30 Days",
+      "summary": "Top 5 sellers generated $626,090 combined revenue"
+    },
+    {
+      "id": "R005",
+      "title": "User Engagement Metrics",
+      "type": "Engagement",
+      "generatedDate": "2024-02-11",
+      "period": "Last 7 Days",
+      "summary": "2,345 daily active users with 67.8% retention rate"
+    }
+  ]
+}
+

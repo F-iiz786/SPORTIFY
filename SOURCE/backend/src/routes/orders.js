@@ -1,0 +1,11 @@
+const express = require('express')
+const { auth, allowRoles } = require('../middlewares/auth')
+const c = require('../controllers/ordersController')
+const router = express.Router()
+router.post('/', auth, c.create)
+router.get('/customer', auth, c.customerOrders)
+router.get('/seller', auth, allowRoles('seller'), c.sellerOrders)
+router.get('/:id', auth, c.getById)
+router.put('/:id/status', auth, allowRoles('seller', 'admin'), c.updateStatus)
+router.delete('/:id', auth, allowRoles('seller', 'admin'), c.deleteOrder)
+module.exports = router

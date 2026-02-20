@@ -1,0 +1,193 @@
+{
+  "logs": [
+    {
+      "id": "LOG001",
+      "timestamp": "2024-02-15T09:45:23",
+      "level": "INFO",
+      "category": "User Management",
+      "action": "User Approved",
+      "description": "User John Smith (ID: U001) was approved by Admin User",
+      "userId": "U001",
+      "adminId": "admin",
+      "ipAddress": "192.168.1.100",
+      "status": "success"
+    },
+    {
+      "id": "LOG002",
+      "timestamp": "2024-02-15T09:42:15",
+      "level": "WARNING",
+      "category": "Product Verification",
+      "action": "Product Rejected",
+      "description": "Product 'Nike Air Max 270' (ID: PV001) was rejected due to incomplete documentation",
+      "productId": "PV001",
+      "adminId": "admin",
+      "ipAddress": "192.168.1.100",
+      "status": "warning"
+    },
+    {
+      "id": "LOG003",
+      "timestamp": "2024-02-15T09:38:47",
+      "level": "ERROR",
+      "category": "Payment",
+      "action": "Payment Failed",
+      "description": "Payment processing failed for Order #ORD-12345. Error: Insufficient funds",
+      "orderId": "ORD-12345",
+      "userId": "U006",
+      "ipAddress": "192.168.1.105",
+      "status": "error"
+    },
+    {
+      "id": "LOG004",
+      "timestamp": "2024-02-15T09:35:12",
+      "level": "INFO",
+      "category": "Authentication",
+      "action": "Login Success",
+      "description": "Admin user logged in successfully from IP 192.168.1.100",
+      "adminId": "admin",
+      "ipAddress": "192.168.1.100",
+      "status": "success"
+    },
+    {
+      "id": "LOG005",
+      "timestamp": "2024-02-15T09:30:28",
+      "level": "WARNING",
+      "category": "Security",
+      "action": "Failed Login Attempt",
+      "description": "Multiple failed login attempts detected from IP 192.168.1.250. Account temporarily locked.",
+      "ipAddress": "192.168.1.250",
+      "status": "warning"
+    },
+    {
+      "id": "LOG006",
+      "timestamp": "2024-02-15T09:25:45",
+      "level": "INFO",
+      "category": "Product Verification",
+      "action": "Product Verified",
+      "description": "Product 'Wilson Pro Staff Tennis Racket' (ID: PV002) was verified and approved",
+      "productId": "PV002",
+      "adminId": "admin",
+      "ipAddress": "192.168.1.100",
+      "status": "success"
+    },
+    {
+      "id": "LOG007",
+      "timestamp": "2024-02-15T09:20:33",
+      "level": "INFO",
+      "category": "Order Management",
+      "action": "Order Status Changed",
+      "description": "Order #ORD-12340 status changed from 'Pending' to 'Processing'",
+      "orderId": "ORD-12340",
+      "adminId": "admin",
+      "ipAddress": "192.168.1.100",
+      "status": "success"
+    },
+    {
+      "id": "LOG008",
+      "timestamp": "2024-02-15T09:15:19",
+      "level": "ERROR",
+      "category": "Database",
+      "action": "Database Connection Error",
+      "description": "Temporary database connection timeout. Retry successful after 2 attempts.",
+      "ipAddress": "192.168.1.100",
+      "status": "error"
+    },
+    {
+      "id": "LOG009",
+      "timestamp": "2024-02-15T09:10:56",
+      "level": "INFO",
+      "category": "User Management",
+      "action": "User Rejected",
+      "description": "User Emma Davis (ID: U002) was rejected. Reason: Incomplete business documentation",
+      "userId": "U002",
+      "adminId": "admin",
+      "ipAddress": "192.168.1.100",
+      "status": "warning"
+    },
+    {
+      "id": "LOG010",
+      "timestamp": "2024-02-15T09:05:42",
+      "level": "INFO",
+      "category": "Notification",
+      "action": "Email Sent",
+      "description": "Verification email sent to user sophia.wilson@example.com",
+      "userId": "U004",
+      "ipAddress": "192.168.1.100",
+      "status": "success"
+    },
+    {
+      "id": "LOG011",
+      "timestamp": "2024-02-15T09:00:18",
+      "level": "WARNING",
+      "category": "Inventory",
+      "action": "Low Stock Alert",
+      "description": "Product 'Nike Basketball Shoes' (SKU: BB-001) stock level below threshold (5 units remaining)",
+      "productId": "BB-001",
+      "status": "warning"
+    },
+    {
+      "id": "LOG012",
+      "timestamp": "2024-02-15T08:55:33",
+      "level": "INFO",
+      "category": "Analytics",
+      "action": "Report Generated",
+      "description": "Monthly revenue report generated for February 2024",
+      "adminId": "admin",
+      "ipAddress": "192.168.1.100",
+      "status": "success"
+    },
+    {
+      "id": "LOG013",
+      "timestamp": "2024-02-15T08:50:27",
+      "level": "ERROR",
+      "category": "API",
+      "action": "API Rate Limit Exceeded",
+      "description": "API rate limit exceeded for user U006. Throttling applied.",
+      "userId": "U006",
+      "ipAddress": "192.168.1.105",
+      "status": "error"
+    },
+    {
+      "id": "LOG014",
+      "timestamp": "2024-02-15T08:45:11",
+      "level": "INFO",
+      "category": "Order Management",
+      "action": "Order Cancelled",
+      "description": "Order #ORD-12335 was cancelled by customer. Refund processed.",
+      "orderId": "ORD-12335",
+      "userId": "U007",
+      "ipAddress": "192.168.1.110",
+      "status": "success"
+    },
+    {
+      "id": "LOG015",
+      "timestamp": "2024-02-15T08:40:05",
+      "level": "WARNING",
+      "category": "Security",
+      "action": "Suspicious Activity",
+      "description": "Unusual activity pattern detected for account U008. Security verification required.",
+      "userId": "U008",
+      "ipAddress": "192.168.1.120",
+      "status": "warning"
+    }
+  ],
+  "statistics": {
+    "totalLogs": 1245,
+    "todayLogs": 15,
+    "errors": 3,
+    "warnings": 4,
+    "info": 8,
+    "byCategory": {
+      "User Management": 245,
+      "Product Verification": 189,
+      "Order Management": 312,
+      "Authentication": 156,
+      "Security": 98,
+      "Payment": 89,
+      "Database": 45,
+      "API": 67,
+      "Inventory": 34,
+      "Notification": 10
+    }
+  }
+}
+
